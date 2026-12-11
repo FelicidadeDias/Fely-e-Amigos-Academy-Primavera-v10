@@ -1,22 +1,21 @@
-# Fely ERP V10
+# Fely ERP V10 — edição local
 
-Aplicação de gestão empresarial para Android, com funcionamento local e offline.
+Aplicação PWA de gestão empresarial para Android, com armazenamento no dispositivo e suporte de utilização offline.
+
+## Módulos
+- Comercial: clientes, fornecedores, vendas, compras e artigos.
+- Financeiro: tesouraria, caixa, despesas e relatórios.
+- Contabilidade: plano de contas de referência PGC Angola, lançamentos de dupla contrapartida, balancete, activos e períodos contabilísticos.
+- Fiscalidade: cadastro de operações fiscais, parametrização de taxas, apuramento auxiliar do IVA e preparação de dados SAF-T (AO).
+- Segurança: cópia de segurança e restauro local em JSON.
 
 ## Instalação
-1. Abra a página publicada pelo GitHub Pages no Chrome do Android.
-2. Aguarde o carregamento inicial com Internet.
-3. No menu do Chrome, escolha **Instalar aplicação** ou **Adicionar ao ecrã inicial**.
-4. Depois da instalação, a aplicação abre em modo autónomo e os módulos principais funcionam sem Internet.
+Abra a página no Chrome Android com Internet na primeira utilização e escolha Instalar aplicação / Adicionar ao ecrã inicial. Depois, a interface e os dados locais funcionam offline.
 
-## Dados e privacidade
-- Os registos são guardados no IndexedDB do próprio dispositivo.
-- Não existe sincronização automática entre telefones nem servidor central.
-- Use **Empresa e definições → Criar cópia de segurança** para exportar os dados em JSON.
-- Guarde a cópia num local seguro e restaure-a no mesmo ou noutro telefone.
-- Limpar os dados do navegador ou desinstalar pode apagar os dados locais.
+## Importante — conformidade
+O sistema é uma ferramenta de gestão e preparação contabilística. Não é software certificado/validado pela AGT, não transmite facturas à plataforma fiscal, não assina documentos com certificação fiscal e o pacote SAF-T exportado é apenas uma preparação interna, não um ficheiro oficial validado. A emissão fiscal e a submissão SAF-T exigem integração, validação e certificação segundo os requisitos aplicáveis.
 
-## Módulos incluídos
-Painel geral, clientes, fornecedores, artigos e serviços, vendas/facturas, compras, despesas, tesouraria, recursos humanos, diário contabilístico, relatórios, dados da empresa e cópias de segurança.
+Referências legais de implementação: PGC aprovado pelo Decreto n.º 82/01; Regime Jurídico das Facturas aprovado pelo Decreto Presidencial n.º 71/25; estrutura SAF-T (AO) indicada no Decreto Executivo n.º 317/20. As taxas de IVA predefinidas são apenas parâmetros de referência e devem ser confirmadas segundo o enquadramento de cada contribuinte e a legislação em vigor.
 
-## Limites desta versão
-Esta é uma base funcional de gestão local, não uma cópia certificada nem uma implementação com paridade integral com o Primavera V10. Os documentos e relatórios são registos de gestão; a conformidade fiscal angolana, facturação certificada, contabilidade oficial, salários e regras legais exigem validação e implementação específica antes de uso oficial.
+## Dados
+Os registos são armazenados no IndexedDB do próprio telefone. Não há sincronização automática entre dispositivos. Faça cópias de segurança frequentes.
